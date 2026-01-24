@@ -1,6 +1,6 @@
 # sales-dashboard
 
-#  Sales & Profit Performance Dashboard (Power BI)
+#  Sales & Profit Performance Dashboard 
 
 ## 📌 Project Overview
 
