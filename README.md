@@ -27,7 +27,7 @@ Organizations often generate high sales revenue but struggle with **low profit m
 
 The dashboard highlights four critical KPIs at the top:
 
-* **Average Profit Margin:** `0.12`
+* **Average of discount :** `0.16`
   → Indicates overall profitability efficiency.
 
 * **Total Sales:** `2.30M`
@@ -143,6 +143,6 @@ This dashboard enables:
 * Data-driven strategic planning
 
 ##  screenshot
-example : https://github.com/shahayush209-svg/sales-dashboard/blob/main/sales%20dash.png
+example : https://github.com/shahayush209-svg/sales-dashboard/blob/main/sales%20report.png
 
 
